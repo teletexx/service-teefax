@@ -1,14 +1,50 @@
 DE,Teletext Recovery
 DS,Wales
-SP,Z:\Documents\Projects\Teletext pages\teletext-full\P716-txt-recovery.tti
-PN,71600
-SC,0000
+SP,C:\Users\Nick\Documents\teletext\P716-txt-recovery.tti
+PN,71601
+SC,0001
 PS,8008
-RE,0
+CT,2,C
+OL,28,@@@@@Cu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,0,XXXXXXXXTEEFAX mpp DAY dd MTH C hh:nn.ss
 OL,1,Q pppRpppTpppW  <$p0p0$p0p0p0p0$p0p0    
 OL,2,Q 5|jR5|jT5|jT]W7 55-5555=%=%5 555-5Pj
 OL,3,Q 5/jR5/jT5/jT]W#!!!,%!!!#!#!! !!!,%Pj
 OL,4,Q ###R###T###WG  Teletext Recovery      
-OL,24,AIndex B Specs  CSoftware F Test Cards  
-FL,700,704,710,740,0,100
+OL,6,MVHS-Teletext                           
+OL,9, A suite of tools for capturing the VBI 
+OL,10, from tape and extracting teletext      
+OL,11, pages from it.                         
+OL,13, The low bandwidth of video tape means  
+OL,14, the quality of the teletext signal in  
+OL,15, VBI is not normally good enough for    
+OL,16, regular decoders to be able to display 
+OL,17, pages correctly, but the processing    
+OL,18, capabilities of VHS-Teletext corrects  
+OL,19, errors and enables most pages to be    
+OL,20, successfully recovered.                
+OL,22,Cgithub.com/ali1234/vhs-teletext        
+OL,24,AIndex BArchivesC SoftwareF Test Cards  
+FL,700,717,710,740,0,100
+PN,71602
+SC,0002
+PS,8000
+CT,2,C
+OL,28,@@@@@Cu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,0,        wxTED Header mpp        %H:%M.%S
+OL,1,Q pppRpppTpppW  <$p0p0$p0p0p0p0$p0p0    
+OL,2,Q 5|jR5|jT5|jT]W7 55-5555=%=%5 555-5Pj
+OL,3,Q 5/jR5/jT5/jT]W#!!!,%!!!#!#!! !!!,%Pj
+OL,4,Q ###R###T###WG  Teletext Recovery      
+OL,6,MDecode-Orc                             
+OL,9, A powerful framework for LaserDisc and 
+OL,10, tape decoding workflows. Includes      
+OL,11, software for decoding various teletext 
+OL,12, standards.                             
+OL,14, Support for NABTS and the NTSC variant 
+OL,15, of WST was added in August 2026,       
+OL,16, enabling pages from services using     
+OL,17, those technologies to be recovered from
+OL,18, VHS for the first time.                
+OL,22,Cgithub.com/decode-orc/decode-orc       
+OL,24,AIndex BArchivesC SoftwareF Test Cards  
