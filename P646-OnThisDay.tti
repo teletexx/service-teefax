@@ -3,28 +3,28 @@ PN,64601
 SC,0001
 CT,25,T
 PS,C000
-OL,0,        On This Day 16/12
+OL,0,        On This Day 17/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 16  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 17  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]ABIRTHS  \
-OL,7,G1770CLudwig van Beethoven: German
-OL,8,G    Ccomposer, in Bonn
+OL,7,G1778CSir Humphrey Davy, discovered
+OL,8,G    Cseveral chemical elements
 OL,9,G
-OL,10,G1775CJane Austen: writer, was born in
-OL,11,G    CSteventon, Hampshire
+OL,10,G1927CRobert Robinson: writer and
+OL,11,G    Cbroadcaster
 OL,12,G
-OL,13,G1863CGeorge Santayana, philosopher,
-OL,14,G    Cpoet, humanist
+OL,13,G1937CKerry Packer: Australian
+OL,14,G    Centrepreneur
 OL,15,G
-OL,16,G1899CSir Noel Coward, playwright
+OL,16,G1940CTommy Steele: singer and actor
 OL,17,G
-OL,18,G1917CArthur C. Clarke: Science fact and
-OL,19,G    Cfiction writer (2001)
-OL,20,G
-OL,21,G1938CLiv Ullmann: actress
+OL,18,G1945CChristopher Cazenove: actor
+OL,19,G
+OL,20,G????CArthur Fiedler
+OL,21,G
 OL,23,C]D                          Wx]D 1/4 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
@@ -32,29 +32,26 @@ PN,64602
 SC,0002
 CT,25,T
 PS,C000
-OL,0,        On This Day 16/12
+OL,0,        On This Day 17/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 16  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 17  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
-OL,6,C]ABIRTHS  \
-OL,7,G1952CJoel Garner: former West Indies
-OL,8,G    Ccricketer
+OL,6,C]ADEATHS  \
+OL,7,G1783CSimon Bolivar, South American
+OL,8,G    CRevolutionary
 OL,9,G
-OL,10,C]ADEATHS  \
-OL,11,G1944CAlton Glenn Miller: US dance
-OL,12,G    Cbandleader lost in an aeroplane
-OL,13,G    Cflight across the English Channel
-OL,14,G
-OL,15,G1965CSomerset Maugham
+OL,10,G1996CRuby Murray, aged 61: N. Ireland
+OL,11,G    Cpop singer
+OL,12,G
+OL,13,C]AEVENTS  \
+OL,14,G1653COliver Cromwell became Lord
+OL,15,G    CProtector
 OL,16,G
-OL,17,C]AEVENTS  \
-OL,18,G1773CAmericans threw chests of tea from
-OL,19,G    Cships into Boston Harbour in
-OL,20,G    Cprotest at taxes imposed by the
-OL,21,G    CBritish. It became known as the
-OL,22,G    CBoston Tea Party
+OL,17,G1791CNew York City traffic regulation
+OL,18,G    Ccreates the 1st 1-way street
+OL,19,G
 OL,23,C]D                          Wx]D 2/4 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
@@ -62,26 +59,25 @@ PN,64603
 SC,0003
 CT,25,T
 PS,C000
-OL,0,        On This Day 16/12
+OL,0,        On This Day 17/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 16  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 17  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]AEVENTS  \
-OL,7,G1905CVariety, covering all phases of
-OL,8,G    Cshow business, 1st published
-OL,9,G
-OL,10,G1907CGreat White Fleet sails from
-OL,11,G    CHampton Downs on its World Cruise
-OL,12,G
-OL,13,G1920CA landslide in the Kansu province
-OL,14,G    Cof China killed around 180,000
-OL,15,G    Cpeople
-OL,16,G
-OL,17,G1929CThe 1st all-talking feature film
-OL,18,G    Cwas made in Britain
-OL,19,G
+OL,7,G1903CThe Wright brothers made the 1st
+OL,8,G    Crecorded flight in a powered
+OL,9,G    Caircraft at Kittyhawk, North
+OL,10,G    CCarolina in the US
+OL,11,G
+OL,12,G1938C1935 agrrement with France
+OL,13,G    Crenounced by Italy
+OL,14,G
+OL,15,G1939CGerman warship Graf Spee
+OL,16,G    Cscuttled outside Montevideo
+OL,17,G    CHarbour
+OL,18,G
 OL,23,C]D                          Wx]D 3/4 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
@@ -89,28 +85,27 @@ PN,64604
 SC,0004
 CT,25,T
 PS,C000
-OL,0,        On This Day 16/12
+OL,0,        On This Day 17/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 16  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 17  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]AEVENTS  \
-OL,7,G1937CThe 1st performance took place in
-OL,8,G    CLondon of Noel Gays Me And My
-OL,9,G    CGirl
-OL,10,G
-OL,11,G1944CGermans begin Battle of the Bulge
-OL,12,G    Cin the Ardennes
+OL,7,G1967CAlec Rose arrived in Australia
+OL,8,G    Cfrom Britain after finishing a
+OL,9,G    C14,500 mile solo sea voyage in the
+OL,10,G    CLively Lady
+OL,11,G
+OL,12,G1976CBlues guitarist Freddie King dies
 OL,13,G
-OL,14,G1960CGeorge Harrison deported from
-OL,15,G    CGermany as he was too young to
-OL,16,G    Cwork
-OL,17,G
-OL,18,G1966CHey Joe released by Jimi Hendrix
-OL,19,G    Cas 1st single
+OL,14,G1982CThe Who play last date in a
+OL,15,G    Cfarewell tour
+OL,16,G
+OL,17,G1983CAn IRA car bomb killed 6 Christmas
+OL,18,G    Cshoppers and injured scores of
+OL,19,G    Cothers outside Harrods in London
 OL,20,G
-OL,21,G1983CThe Who officially split
 OL,23,C]D                          Wx]D 4/4 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
