@@ -1,6 +1,6 @@
 DE,Teletext Archives
 DS,Wales
-SP,C:\Users\Nick\Documents\teletext\P717-txt-archives.tti
+SP,C:\Users\tamar\Documents\service-teefax\P717-txt-archives.tti
 PN,71701
 SC,0001
 PS,8008
@@ -68,13 +68,13 @@ OL,1,Q pppRpppTpppW  <$p0p0$p0p0p0p0$p0p0
 OL,2,Q 5|jR5|jT5|jT]W7 55-5555=%=%5 555-5Pj
 OL,3,Q 5/jR5/jT5/jT]W#!!!,%!!!#!#!! !!!,%Pj
 OL,4,Q ###R###T###WG  Teletext Archives      
-OL,6,MU.S. Teletext Archive                  
-OL,9, An archive of USA teletext services    
+OL,6,MNorth American Teletext Archive        
+OL,9, An archive of teletext services        
 OL,10, recovered from video tape. Started in  
 OL,11, 2026, this represents the only         
 OL,12, comprehensive online record of pages   
-OL,13, from American teletext services        
+OL,13, from North American teletext services  
 OL,14, including ExtraVision, Electra and     
 OL,15, many more.                             
-OL,22,Ctvta-yt.github.io/U.S.-Teletext-Website
+OL,22,Cnateletext.com                         
 OL,24,AIndex B Specs  CSoftware F Test Cards  
