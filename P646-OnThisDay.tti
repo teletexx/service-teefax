@@ -3,28 +3,27 @@ PN,64601
 SC,0001
 CT,25,T
 PS,C000
-OL,0,        On This Day 29/12
+OL,0,        On This Day 30/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 29  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 30  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]ABIRTHS  \
-OL,7,G1721CMadame de Pompadour
+OL,7,G1865CRudyard Kipling, author
 OL,8,G
-OL,9,G1800CCharles Goodyear, invented
-OL,10,G    Cvulcanization process for rubber
-OL,11,G
-OL,12,G1808CAndrew Johnson, 17th President
-OL,13,G    C(1865-1869)
-OL,14,G
-OL,15,G1809CWilliam Ewart Gladstone: British
-OL,16,G    CPrime Minister
+OL,9,G1869CStephen Leacock
+OL,10,G
+OL,11,G1876CPablo Casals, Cellist
+OL,12,G
+OL,13,G1937CGordon Banks: former England
+OL,14,G    Cfootballer
+OL,15,G
+OL,16,G1957CNick Skelton: showjumper
 OL,17,G
-OL,18,G1876CPablo Picasso: Spanish painter
-OL,19,G
-OL,20,G1928CBernard Cribbins: comedy actor
-OL,21,G
+OL,18,G1959CTracy Ullman: US actress and
+OL,19,G    Ccomedienne
+OL,20,G
 OL,23,C]D                          Wx]D 1/3 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
@@ -32,27 +31,26 @@ PN,64602
 SC,0002
 CT,25,T
 PS,C000
-OL,0,        On This Day 29/12
+OL,0,        On This Day 30/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 29  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 30  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
-OL,6,C]ABIRTHS  \
-OL,7,G1936CMary Tylor Moore: US actress
-OL,8,G
-OL,9,G1938CHarvey Smith: showjumper
-OL,10,G
-OL,11,G1938CJon Voight: US actor
+OL,6,C]ADEATHS  \
+OL,7,G1916CGrigori Rasputin, Russian
+OL,8,G    Cgregorian monk, assassinated
+OL,9,G
+OL,10,G1979CRichard Rodgers: US composer and
+OL,11,G    Cpartner of Oscar Hammerstein
 OL,12,G
-OL,13,G1946CMarianne Faithfull: actress and
-OL,14,G    Csinger
-OL,15,G
-OL,16,G1951CLord Beaverbrook
+OL,13,G1996CLew Ayres, aged 88: US film star
+OL,14,G
+OL,15,C]AEVENTS  \
+OL,16,G1817C1st coffee planted in Hawaii
 OL,17,G
-OL,18,G1966CMartin Offiah: Rugby League
-OL,19,G    Cinternational
-OL,20,G
+OL,18,G1853CGadsden Purchase signed
+OL,19,G
 OL,23,C]D                          Wx]D 2/3 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
@@ -60,28 +58,27 @@ PN,64603
 SC,0003
 CT,25,T
 PS,C000
-OL,0,        On This Day 29/12
+OL,0,        On This Day 30/12
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 29  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DDec 30  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
-OL,6,C]ADEATHS  \
-OL,7,G1170CSaint Thomas  Becket murdered by
-OL,8,G    C4 knights in Canterbury Cathedral
-OL,9,G
-OL,10,G1995CVivian Blaine: actress, aged 74
-OL,11,G
-OL,12,C]AEVENTS  \
-OL,13,G1845CTexas became the 28th state of the
-OL,14,G    CUS
+OL,6,C]AEVENTS  \
+OL,7,G1915C200 people died when the cruise
+OL,8,G    Cliner Persia was hit by a
+OL,9,G    Ctorpedo off Crete
+OL,10,G
+OL,11,G1922CRussia officially became the USSR
+OL,12,G
+OL,13,G1932CThe London-Brighton railway line
+OL,14,G    Cwas electrified
 OL,15,G
-OL,16,G1890CThe massacre of Wounded Knee took
-OL,17,G    Cplace in South Dakota in America
-OL,18,G    CThe US Army killed more than 200
-OL,19,G    Cnative Sioux Indians in the battle
+OL,16,G1940CHeavy incendiary bomb raid on
+OL,17,G    CLondon
+OL,18,G
+OL,19,G1947CKing Michael of Rumania abdicates
 OL,20,G
-OL,21,G1895CJameson Raid
 OL,23,C]D                          Wx]D 3/3 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
