@@ -3,285 +3,57 @@ PN,64601
 SC,0001
 CT,25,T
 PS,C000
-OL,0,        On This Day 01/01
+OL,0,        On This Day 02/01
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 02  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]ABIRTHS  \
-OL,7,G1879CE.M.Forster, English author and
-OL,8,G    Cplaywright.
+OL,7,G1920CIsaac Asimov, American science
+OL,8,G    Cfiction author.
 OL,9,G
-OL,10,G1879CWilliam Fox, founder of the Fox
-OL,11,G    CFilm Corporation.
+OL,10,G1938CDavid Bailey, English photographer
+OL,11,G    Cand painter.
 OL,12,G
-OL,13,G1895CJ.Edgar Hoover, first director of
-OL,14,G    Cthe FBI.
+OL,13,G1968CCuba Gooding Jr, American actor
+OL,14,G    Cand producer.
 OL,15,G
-OL,16,G1912CKim Philby, British spy and double
-OL,17,G    Cagent member of the "Cambridge
-OL,18,G    CFive".
-OL,19,G
-OL,23,C]D                          Wx]D 1/10
+OL,16,G1980CKemi Badenoch, British Tory
+OL,17,G    Cpolitician.
+OL,18,G
+OL,19,G1991CBen Hardy, British actor who
+OL,20,G    Cstarred in the "X-Man" films.
+OL,21,G
+OL,23,C]D                          Wx]D 1/2 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
 PN,64602
 SC,0002
 CT,25,T
 PS,C000
-OL,0,        On This Day 01/01
+OL,0,        On This Day 02/01
 OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
 OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]ABIRTHS  \
-OL,7,G1919CSheila Mercier, British actress
-OL,8,G    Cwho played Annie Sugden in
-OL,9,G    C"Emmerdale Farm".
-OL,10,G
-OL,11,G1919CJ.D. Salinger, American author of
-OL,12,G    C"The Catcher in the Rye".
-OL,13,G
-OL,14,G1933CJoe Orton, English dramatist.
-OL,15,G
-OL,16,G1955CMary Beard, English academic and
-OL,17,G    Ctelevision presenter.
-OL,18,G
-OL,19,G1958CGrandmaster Flash, Barbadian
-OL,20,G    Crapper and DJ.
-OL,21,G
-OL,23,C]D                          Wx]D 2/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64603
-SC,0003
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]ABIRTHS  \
-OL,7,G1969CVerne Troyer, actor who played
-OL,8,G    CMini-Me in the "Austin Powers"
-OL,9,G    Cfilm series.
-OL,10,G
-OL,11,G1981CJonas Armstrong, actor who
-OL,12,G    Cportrayed the title character
-OL,13,G
-OL,14,G1981Cin the BBC's "Robin Hood" between
-OL,15,G    C2006 and 2009.
-OL,16,G
-OL,17,G1986CColin Morgan, actor ("Merlin",
-OL,18,G    C"Humans").
-OL,19,G
-OL,20,C]ADEATHS  \
-OL,21,G1953CHank Williams, American singer-
-OL,22,G    Csongwriter.
-OL,23,C]D                          Wx]D 3/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64604
-SC,0004
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
+OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 02  
 OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
 OL,5,S#######################################
 OL,6,C]ADEATHS  \
-OL,7,G2001CRay Walston, American actor ("My
-OL,8,G    CFavorite Martian")
-OL,9,G
-OL,10,C]AEVENTS  \
-OL,11,G1651CCharles II is crowned King of
-OL,12,G    CScotland at Scone Palace.
-OL,13,G
-OL,14,G1772CThe first traveller's cheques are
-OL,15,G    Cissued by the London Credit
-OL,16,G    CExchange Company.
-OL,17,G
-OL,18,G1778CThe first edition of The Times is
-OL,19,G    Cpublished in London.
-OL,20,G
-OL,23,C]D                          Wx]D 4/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64605
-SC,0005
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1801CThe United Kingdom of Great
-OL,8,G    CBritain and Ireland is proclaimed.
-OL,9,G
-OL,10,G1801CCeres, the largest and first known
-OL,11,G    Cobject in the Asteroid Belt, is
-OL,12,G    Cdiscovered by Giuseppe Piazzi.
-OL,13,G
-OL,14,G1818CMary Shelley publishes her novel
-OL,15,G    C"Frankenstein".
-OL,16,G
-OL,17,G1834CGermany forms the Zollverein
-OL,18,G    Ccustoms union.
-OL,19,G
-OL,20,G1877CQueen Victoria is proclaimed
-OL,21,G    CEmpress of India.
-OL,23,C]D                          Wx]D 5/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64606
-SC,0006
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1898CNew York annexes land from
-OL,8,G    Csurrounding counties, creating the
-OL,9,G    CCity of Greater New York,
-OL,10,G    Ccomprising four boroughs:
-OL,11,G    CManhattan, Brooklyn, Queens and
-OL,12,G    CThe Bronx.
-OL,13,G
-OL,14,G1901CSix British colonies federate as
-OL,15,G    Cthe Commonwealth of Australia.
-OL,16,G
-OL,17,G1909CPensions are paid for the first
-OL,18,G    Ctime to people over 70 in the UK.
-OL,19,G
-OL,20,G1923CBritain's railways are grouped
-OL,21,G    Cinto the "Big Four".
-OL,23,C]D                          Wx]D 6/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64607
-SC,0007
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1934CAlcatraz Island in San Fransisco
-OL,8,G    CBay becomes a United States
-OL,9,G    Cfederal prison.
-OL,10,G
-OL,11,G1948CThe British railway network is
-OL,12,G    Cnationalised, forming British
-OL,13,G    CRailways.
-OL,14,G
-OL,15,G1973CDenmark, Ireland and the United
-OL,16,G    CKingdom are admitted into the
-OL,17,G    CEuropean Economic Community.
-OL,18,G
-OL,19,G1981CGreece is admitted into the
-OL,20,G    CEuropean Community.
-OL,21,G
-OL,23,C]D                          Wx]D 7/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64608
-SC,0008
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1983CARPANET officially changes to
-OL,8,G    Cusing TCP/IP, effectively creating
-OL,9,G    Cthe Internet.
-OL,10,G
-OL,11,G1985CThe first British mobile phone
-OL,12,G    Ccall is made by Michael Harrison
-OL,13,G    Cto his father Sir Ernest Harrison,
-OL,14,G    Cchair of Vodafone.
-OL,15,G
-OL,16,G1993CCzechoslovakia is dissolved and
-OL,17,G    Cdivided into the Czech Republic
-OL,18,G    Cand Slovak Republic.
-OL,19,G
-OL,23,C]D                          Wx]D 8/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64609
-SC,0009
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1993CITV franchise changes: Carlton,
-OL,8,G    CMeridian and Westcountry begin
-OL,9,G    Cbroadcasting in their respective
-OL,10,G    Cregions, and GMTV commences its
-OL,11,G    Cbreakfast television service.
+OL,7,G2011CPete Postlethwaite, English actor.
+OL,8,G
+OL,9,G2019CJulia Grant, transgender activist
+OL,10,G    Cwhose transition was chronicled in
+OL,11,G    Ca series of BBC documentaries.
 OL,12,G
-OL,13,G1993CTeletext Ltd replaces ORACLE as
-OL,14,G    Cthe teletext provider for ITV and
-OL,15,G    CChannel 4.
-OL,16,G
-OL,17,G1995CThe World Trade Organisation comes
-OL,18,G    Cinto being.
-OL,19,G
-OL,20,G1995CAustria, Finland and Sweden join
-OL,21,G    Cthe EU.
-OL,23,C]D                          Wx]D 9/10
-OL,24,ASudoku    BMoundcurn    CIntro    FBlog
-FL,648,649,641,642,8ff,640
-PN,64610
-SC,0010
-CT,25,T
-PS,C000
-OL,0,        On This Day 01/01
-OL,1,C]Q`p pp  `pp0p`0p pp  pp `p p p        
-OL,2,C]Qj5j5  j5 j5j5   j5j5         
-OL,3,C]Qj5j5  j5 k5 #}  j5k5"!DJan 01  
-OL,4,C]Q+.!/*%  *% /*%/(,'  /.!/*% /         
-OL,5,S#######################################
-OL,6,C]AEVENTS  \
-OL,7,G1999CThe Euro currency is introduced in
-OL,8,G    Celeven EU member nations.
-OL,9,G
-OL,10,G2001CGreece becomes the 12th country to
-OL,11,G    Cadopt the Euro.
-OL,12,G
-OL,13,G2007CBulgaria and Romania join the EU.
-OL,14,G
-OL,15,G2023CCroatia becomes the 20th Eurozone
-OL,16,G    Ccountry.
+OL,13,C]AEVENTS  \
+OL,14,G1941CCardiff Cathedral is severely
+OL,15,G    Cdamaged by Luftwaffe bombs during
+OL,16,G    Cthe Cardiff Blitz.
 OL,17,G
-OL,18,G2024CThe Mickey Mouse cartoon
-OL,19,G    C"Steamboat Willie" enters the
-OL,20,G    Cpublic domain in the US.
-OL,21,G
-OL,23,C]D                          Wx]D10/10
+OL,18,G1959CLuna 1, the first spacecraft to
+OL,19,G    Creach the vicinity of the Moon and
+OL,20,G    Cto orbit the Sun, is launched by
+OL,21,G    Cthe Soviet Union.
+OL,23,C]D                          Wx]D 2/2 
 OL,24,ASudoku    BMoundcurn    CIntro    FBlog
 FL,648,649,641,642,8ff,640
